@@ -133,6 +133,30 @@ h2 {
   border-bottom: 1px solid #e0e0e0;
 }
 
+/* News callout in the intro */
+.highlight {
+  margin-top: 22px;
+  padding: 14px 18px;
+  border-left: 3px solid #2c5aa0;
+  background: #f4f7fb;
+  border-radius: 0 4px 4px 0;
+}
+
+.highlight p {
+  margin-bottom: 0;
+  text-align: left;
+}
+
+.highlight .tag {
+  display: block;
+  margin-bottom: 4px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #2c5aa0;
+}
+
 .medals {
   margin-top: 25px;
   margin-bottom: 10px;

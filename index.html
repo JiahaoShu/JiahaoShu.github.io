@@ -6,12 +6,12 @@
     <meta name="referrer" content="strict-origin-when-cross-origin">
     <title>Jiahao Shu</title>
     <meta name="author" content="Jiahao Shu">
-    <meta name="description" content="Jiahao Shu, master's student at Carnegie Mellon University. Applied machine learning, embodied AI, autonomous driving.">
+    <meta name="description" content="Jiahao Shu, master's student at Carnegie Mellon University. Applied machine learning, embodied AI, autonomous driving. 1st place, nuPlan track, AlpaSim E2E Closed Loop Challenge 2026.">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="canonical" href="https://www.jiahaoshu.top/">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Jiahao Shu | Applied Machine Learning">
-    <meta property="og:description" content="CMU MITS student working on applied machine learning, robot learning, and reliable model evaluation. Seeking Summer 2027 ML and software engineering internships.">
+    <meta property="og:description" content="CMU MITS student working on applied machine learning, autonomous driving, and robot learning. 1st place, nuPlan track, AlpaSim E2E Closed Loop Challenge 2026. Seeking Summer 2027 ML and software engineering internships.">
     <meta property="og:url" content="https://www.jiahaoshu.top/">
     <meta property="og:image" content="https://www.jiahaoshu.top/images/Jiahaoshu.jpg">
     <meta property="og:image:alt" content="Jiahao Shu">
@@ -60,11 +60,41 @@
           <p class="zh">我的兴趣包括<strong>应用机器学习</strong>、<strong>具身智能与自动驾驶</strong>，以及<strong>鲁棒的 AI 系统</strong>。我特别关注模型在真实世界条件下的表现，以及如何构建在训练环境之外依然可靠运行的系统。</p>
           <p class="en">I'm looking for Summer 2027 internships in machine learning and software engineering.</p>
           <p class="zh">我正在寻找 2027 年暑期机器学习或软件工程方向的实习。</p>
+          <div class="highlight">
+            <p class="en">
+              <span class="tag">News · Nov 2026</span>
+              Our team SymPhi, with Baoshen Guo and Prof. Zhiqing Hong, won
+              <strong>first place in the nuPlan track</strong> of the
+              <a href="https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026">AlpaSim E2E Closed Loop Challenge 2026</a>,
+              organized by NVIDIA, KE:SAI, and HKU OpenDriveLab.
+            </p>
+            <p class="zh">
+              <span class="tag">动态 · 2026 年 11 月</span>
+              我与 Baoshen Guo、Zhiqing Hong 老师组成的 SymPhi 队，获得
+              <a href="https://huggingface.co/spaces/nvidia/AlpasimE2EClosedLoopChallenge2026">AlpaSim 端到端闭环挑战赛 2026</a>
+              <strong>nuPlan 赛道第一名</strong>。比赛由 NVIDIA、KE:SAI 和香港大学 OpenDriveLab 主办。
+            </p>
+          </div>
         </section>
 
         <section>
           <h2><span class="en">Experience</span><span class="zh">经历</span></h2>
           <ul class="entries">
+            <li>
+              <strong><span class="en">Team SymPhi, Singapore-MIT Alliance for Research and Technology (SMART)</span><span class="zh">SymPhi 队 · 新加坡-麻省理工学院研究与技术联盟（SMART）</span></strong>
+              <span class="meta">
+                <span class="en">AlpaSim E2E Closed Loop Challenge 2026, nuPlan track · 1st place · Jul 2026 – Nov 2026</span>
+                <span class="zh">AlpaSim 端到端闭环挑战赛 2026 · nuPlan 赛道第一名 · 2026.07 – 2026.11</span>
+              </span>
+              <span class="desc">
+                <span class="en">With Baoshen Guo and Prof. Zhiqing Hong, built GuardLTF, a camera-only end-to-end driving planner that took first place in the nuPlan track. The challenge runs each policy in closed loop inside the AlpaSim neural-rendering simulator, where a single at-fault collision or off-road exit zeroes the whole scene.</span>
+                <span class="zh">与 Baoshen Guo、Zhiqing Hong 老师合作完成纯视觉端到端驾驶规划器 GuardLTF，获 nuPlan 赛道第一名。比赛在 AlpaSim 神经渲染仿真器中闭环运行参赛策略，一次有责碰撞或驶出道路，整个场景即记零分。</span>
+              </span>
+              <span class="desc">
+                <span class="en">GuardLTF keeps a pretrained Latent TransFuser planner frozen and adds a road-boundary-aware trajectory decoder and a risk-aware decision layer. On the official leaderboard it drove 2.28 km per at-fault incident, against 0.83 km for the unchanged planner. Results will be presented at the World Models in Physical AI workshop at NeurIPS 2026.</span>
+                <span class="zh">GuardLTF 冻结预训练的 Latent TransFuser 规划器，在其上增加道路边界感知的轨迹解码器和风险感知决策层。在官方排行榜上，GuardLTF 平均每 2.28 km 发生一次有责事故，未改动的原规划器为 0.83 km。比赛结果将在 NeurIPS 2026 的 World Models in Physical AI workshop 上展示。</span>
+              </span>
+            </li>
             <li>
               <strong><span class="en">Lenovo</span><span class="zh">联想</span></strong>
               <span class="meta">
@@ -113,8 +143,18 @@
         </section>
 
         <section>
-          <h2 id="publications"><span class="en">Publication</span><span class="zh">论文</span></h2>
+          <h2 id="publications"><span class="en">Publications and Reports</span><span class="zh">论文与技术报告</span></h2>
           <ul class="entries">
+            <li>
+              <strong>Guarded Latent TransFuser with a Risk-Aware Decision Layer: AlpaSim E2E Closed Loop Challenge Technical Report (nuPlan Track)</strong>
+              <span class="meta">
+                Baoshen Guo, <span class="me">Jiahao Shu</span>, Zhiqing Hong
+              </span>
+              <span class="desc">
+                <span class="en">Technical report, 2026 · 1st place, nuPlan track · report and code not yet public</span>
+                <span class="zh">技术报告，2026 · nuPlan 赛道第一名 · 报告与代码尚未公开</span>
+              </span>
+            </li>
             <li>
               <strong><a href="https://arxiv.org/abs/2512.17875">Visually Prompted Benchmarks Are Surprisingly Fragile</a></strong>
               <span class="meta">
@@ -145,8 +185,8 @@
 
       <footer>
         <p>
-          <span class="en">Last updated: October 2026</span>
-          <span class="zh">最后更新：2026 年 10 月</span>
+          <span class="en">Last updated: November 2026</span>
+          <span class="zh">最后更新：2026 年 11 月</span>
         </p>
       </footer>
     </div>
